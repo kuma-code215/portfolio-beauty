@@ -1,0 +1,666 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LUMINA BEAUTY | 美容サロンLP（ポートフォリオ）</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <!-- Top info bar -->
+  <div class="topbar py-2">
+    <div class="container d-flex flex-wrap justify-content-between gap-2 align-items-center">
+      <div class="small text-muted">
+        〒000-0000 東京都〇〇区〇〇 1-2-3｜火〜日 10:00–19:00（最終受付 18:00）
+      </div>
+      <div class="d-flex gap-2">
+        <a class="btn btn-sm btn-outline-secondary" href="#menu">メニュー</a>
+        <a class="btn btn-sm btn-primary" href="#booking">WEB予約</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="fw-bold tracking-tight">LUMINA</span>
+          <span class="text-muted small d-none d-md-inline">BEAUTY SALON</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="nav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="#concept">コンセプト</a></li>
+            <li class="nav-item"><a class="nav-link" href="#features">選ばれる理由</a></li>
+            <li class="nav-item"><a class="nav-link" href="#menu">メニュー</a></li>
+            <li class="nav-item"><a class="nav-link" href="#staff">スタッフ</a></li>
+            <li class="nav-item"><a class="nav-link" href="#gallery">ギャラリー</a></li>
+            <li class="nav-item"><a class="nav-link" href="#access">アクセス</a></li>
+          </ul>
+
+          <div class="d-lg-flex ms-lg-3 gap-2 mt-3 mt-lg-0">
+            <a class="btn btn-outline-secondary btn-sm" href="#contact">お問い合わせ</a>
+            <a class="btn btn-primary btn-sm" href="#booking">WEB予約</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="container py-5 py-lg-6 position-relative">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <p class="eyebrow mb-2">「似合う」を、上品にアップデート</p>
+          <h1 class="display-4 fw-bold lh-sm hero-title">
+            透明感 × 立体感。<br class="d-none d-md-inline">
+            大人のための<br class="d-md-none">
+            “美しさの設計”。
+          </h1>
+          <p class="lead mt-3 text-body-secondary">
+            カット・カラー・ヘッドスパ・眉/まつげまで。
+            その日の気分だけじゃなく、ライフスタイルに馴染むスタイルをご提案します。
+          </p>
+
+          <div class="d-flex flex-wrap gap-2 mt-4">
+            <a class="btn btn-primary btn-lg" href="#booking">WEB予約</a>
+            <a class="btn btn-outline-secondary btn-lg" href="#menu">メニューを見る</a>
+          </div>
+
+          <div class="d-flex flex-wrap gap-2 mt-4">
+            <span class="badge text-bg-light border">初回限定クーポン</span>
+            <span class="badge text-bg-light border">女性スタッフ在籍</span>
+            <span class="badge text-bg-light border">半個室ブース</span>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="hero-card p-4 p-md-5 rounded-4 shadow-sm">
+            <div class="d-flex align-items-center justify-content-between gap-2">
+              <div>
+                <div class="small text-muted">初回限定</div>
+                <div class="h3 fw-bold mt-1 mb-0">カット + 透明感カラー</div>
+              </div>
+              <div class="price-tag text-end">
+                <div class="small text-muted">税込</div>
+                <div class="h2 fw-bold mb-0">¥9,900</div>
+              </div>
+            </div>
+            <hr class="my-4">
+            <ul class="list-unstyled mb-0">
+              <li class="d-flex gap-2 mb-2"><span class="check"></span><span>カウンセリング 10分</span></li>
+              <li class="d-flex gap-2 mb-2"><span class="check"></span><span>シャンプー・ブロー込み</span></li>
+              <li class="d-flex gap-2"><span class="check"></span><span>ホームケアの提案付き</span></li>
+            </ul>
+            <a class="btn btn-primary w-100 mt-4" href="#booking">このクーポンで予約</a>
+            <p class="small text-muted mt-2 mb-0">※金額・内容はデモです。実運用に合わせて調整してください。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wave wave-bottom" aria-hidden="true"></div>
+  </section>
+
+  <!-- Concept -->
+  <section class="section-pad" id="concept">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <div class="ratio ratio-4x3 rounded-4 overflow-hidden border shadow-sm">
+            <div class="placeholder-media d-flex align-items-center justify-content-center">
+              <span class="text-muted">CONCEPT IMAGE（差し替え）</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <p class="eyebrow">CONCEPT</p>
+          <h2 class="display-6 fw-bold mb-3 section-title">“盛る”より、“整える”。</h2>
+          <p class="text-body-secondary mb-4">
+            LUMINAは、髪・眉・肌のトーンを「整える」ことで、素顔の延長にある美しさを引き出します。
+            仕上がりの写真より、次の日の「扱いやすさ」を大切に。
+          </p>
+          <div class="row g-3">
+            <div class="col-sm-6">
+              <div class="mini p-3 rounded-4">
+                <div class="fw-bold">似合わせ設計</div>
+                <div class="small text-body-secondary mt-1">骨格・髪質・服装の癖まで。</div>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="mini p-3 rounded-4">
+                <div class="fw-bold">ケア重視</div>
+                <div class="small text-body-secondary mt-1">ダメージの原因から最小化。</div>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="mini p-3 rounded-4">
+                <div class="fw-bold">再現性</div>
+                <div class="small text-body-secondary mt-1">朝3分で整うスタイル。</div>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="mini p-3 rounded-4">
+                <div class="fw-bold">上質空間</div>
+                <div class="small text-body-secondary mt-1">半個室でゆったり。</div>
+              </div>
+            </div>
+          </div>
+          <div class="d-flex gap-2 mt-4">
+            <a class="btn btn-outline-secondary" href="#gallery">雰囲気を見る</a>
+            <a class="btn btn-primary" href="#booking">WEB予約</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section-pad section-soft" id="features">
+    <div class="container">
+      <div class="d-flex align-items-end justify-content-between flex-wrap gap-2 mb-3">
+        <div>
+          <p class="eyebrow mb-2">FEATURES</p>
+          <h2 class="display-6 fw-bold mb-0 section-title">選ばれる理由</h2>
+        </div>
+        <div class="small text-muted">※すべてデモ文言。あなたの強みに置き換えると完成度UP。</div>
+      </div>
+
+      <div class="row g-3 g-lg-4">
+        <div class="col-md-4">
+          <div class="card h-100 feature-card">
+            <div class="card-body">
+              <div class="icon-pill mb-3" aria-hidden="true">01</div>
+              <h3 class="h5 fw-bold">丁寧なカウンセリング</h3>
+              <p class="text-body-secondary mb-0">
+                なりたい雰囲気・悩み・生活習慣から、似合う落としどころを一緒に決めます。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 feature-card">
+            <div class="card-body">
+              <div class="icon-pill mb-3" aria-hidden="true">02</div>
+              <h3 class="h5 fw-bold">透明感カラー設計</h3>
+              <p class="text-body-secondary mb-0">
+                肌色・職場トーン・色落ちまで計算。上品に見える配合をご提案。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 feature-card">
+            <div class="card-body">
+              <div class="icon-pill mb-3" aria-hidden="true">03</div>
+              <h3 class="h5 fw-bold">リラックススパ</h3>
+              <p class="text-body-secondary mb-0">
+                首・肩の疲れまでふわっと軽く。香りと温度にこだわったスパメニュー。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-3 g-lg-4 mt-0 mt-lg-1">
+        <div class="col-md-4">
+          <div class="card h-100 feature-card">
+            <div class="card-body">
+              <div class="icon-pill mb-3" aria-hidden="true">04</div>
+              <h3 class="h5 fw-bold">時短スタイリング提案</h3>
+              <p class="text-body-secondary mb-0">
+                乾かし方・アイロンの角度まで。次の日から迷わない“手順”を渡します。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 feature-card">
+            <div class="card-body">
+              <div class="icon-pill mb-3" aria-hidden="true">05</div>
+              <h3 class="h5 fw-bold">眉・まつげも同日OK</h3>
+              <p class="text-body-secondary mb-0">
+                ヘアと顔まわりの印象を一体で整えて、完成度を上げます（サンプル）。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 feature-card">
+            <div class="card-body">
+              <div class="icon-pill mb-3" aria-hidden="true">06</div>
+              <h3 class="h5 fw-bold">通いやすいプラン</h3>
+              <p class="text-body-secondary mb-0">
+                メンテ周期に合わせた回数券/サブスクなども設計可能（サンプル）。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Menu / Pricing -->
+  <section class="section-pad" id="menu">
+    <div class="container">
+      <div class="d-flex align-items-end justify-content-between flex-wrap gap-2 mb-3">
+        <div>
+          <p class="eyebrow mb-2">MENU</p>
+          <h2 class="display-6 fw-bold mb-0 section-title">人気メニュー</h2>
+        </div>
+        <a class="link-primary fw-semibold text-decoration-none" href="#booking">予約する →</a>
+      </div>
+
+      <div class="row g-3 g-lg-4">
+        <div class="col-lg-4">
+          <div class="card h-100 price-card">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start gap-3">
+                <div>
+                  <div class="small text-muted">人気 No.1</div>
+                  <h3 class="h5 fw-bold mt-1">カット + 透明感カラー</h3>
+                </div>
+                <div class="fw-bold h4 mb-0">¥9,900</div>
+              </div>
+              <p class="text-body-secondary mt-2">似合わせカット + 低彩度の透明感カラー（デモ）。</p>
+              <ul class="small text-body-secondary ps-3 mb-0">
+                <li>所要：120分</li>
+                <li>シャンプー・ブロー込</li>
+              </ul>
+            </div>
+            <div class="card-footer bg-transparent border-0 pt-0">
+              <a class="btn btn-primary w-100" href="#booking">このメニューで予約</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <div class="card h-100 price-card">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start gap-3">
+                <div>
+                  <div class="small text-muted">人気 No.2</div>
+                  <h3 class="h5 fw-bold mt-1">髪質改善トリートメント</h3>
+                </div>
+                <div class="fw-bold h4 mb-0">¥8,800</div>
+              </div>
+              <p class="text-body-secondary mt-2">うねり・広がりを扱いやすく（デモ）。</p>
+              <ul class="small text-body-secondary ps-3 mb-0">
+                <li>所要：90分</li>
+                <li>ホームケア付</li>
+              </ul>
+            </div>
+            <div class="card-footer bg-transparent border-0 pt-0">
+              <a class="btn btn-outline-secondary w-100" href="#booking">相談して予約</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <div class="card h-100 price-card">
+            <div class="card-body">
+              <div class="d-flex justify-content-between align-items-start gap-3">
+                <div>
+                  <div class="small text-muted">人気 No.3</div>
+                  <h3 class="h5 fw-bold mt-1">アロマヘッドスパ</h3>
+                </div>
+                <div class="fw-bold h4 mb-0">¥6,600</div>
+              </div>
+              <p class="text-body-secondary mt-2">疲れが抜ける“静かな時間”（デモ）。</p>
+              <ul class="small text-body-secondary ps-3 mb-0">
+                <li>所要：60分</li>
+                <li>首肩ほぐし付</li>
+              </ul>
+            </div>
+            <div class="card-footer bg-transparent border-0 pt-0">
+              <a class="btn btn-outline-secondary w-100" href="#booking">スパで予約</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-4 small text-muted">
+        ※料金・内容はサンプルです。公開前に必ず実店舗に合わせて修正してください。
+      </div>
+    </div>
+  </section>
+
+  <!-- Staff -->
+  <section class="section-pad section-soft" id="staff">
+    <div class="container">
+      <div class="d-flex align-items-end justify-content-between flex-wrap gap-2 mb-3">
+        <div>
+          <p class="eyebrow mb-2">STAFF</p>
+          <h2 class="display-6 fw-bold mb-0 section-title">担当スタイリスト</h2>
+        </div>
+        <div class="small text-muted">“指名しやすい”プロフィールにするとCVが上がる。</div>
+      </div>
+
+      <div class="row g-3 g-lg-4">
+        <div class="col-md-4">
+          <div class="card h-100 staff-card">
+            <div class="ratio ratio-1x1">
+              <div class="placeholder-media d-flex align-items-center justify-content-center">
+                <span class="text-muted">STAFF 01</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="fw-bold h5 mb-1">Mika</div>
+              <div class="small text-muted">透明感カラー / 顔まわりカット</div>
+              <p class="text-body-secondary small mt-2 mb-0">
+                似合わせの“角度”を丁寧に。伸びても崩れにくい設計が得意。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 staff-card">
+            <div class="ratio ratio-1x1">
+              <div class="placeholder-media d-flex align-items-center justify-content-center">
+                <span class="text-muted">STAFF 02</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="fw-bold h5 mb-1">Rina</div>
+              <div class="small text-muted">髪質改善 / まとまるボブ</div>
+              <p class="text-body-secondary small mt-2 mb-0">
+                手ぐしで整う“まとまり”へ。ケアの優先順位を分かりやすく提案します。
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 staff-card">
+            <div class="ratio ratio-1x1">
+              <div class="placeholder-media d-flex align-items-center justify-content-center">
+                <span class="text-muted">STAFF 03</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="fw-bold h5 mb-1">Saki</div>
+              <div class="small text-muted">ヘッドスパ / くすみケア</div>
+              <p class="text-body-secondary small mt-2 mb-0">
+                眠れるスパ。香り・圧・温度にこだわって整えます。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="section-pad" id="gallery">
+    <div class="container">
+      <div class="d-flex align-items-end justify-content-between flex-wrap gap-2 mb-3">
+        <div>
+          <p class="eyebrow mb-2">GALLERY</p>
+          <h2 class="display-6 fw-bold mb-0 section-title">仕上がりイメージ</h2>
+        </div>
+        <div class="small text-muted">画像差し替えで一気に“本物”になるゾーン。</div>
+      </div>
+
+      <div class="row g-3">
+        <div class="col-6 col-lg-3">
+          <div class="ratio ratio-1x1 rounded-4 overflow-hidden border">
+            <div class="placeholder-media d-flex align-items-center justify-content-center"><span class="text-muted">IMG 01</span></div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="ratio ratio-1x1 rounded-4 overflow-hidden border">
+            <div class="placeholder-media d-flex align-items-center justify-content-center"><span class="text-muted">IMG 02</span></div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="ratio ratio-1x1 rounded-4 overflow-hidden border">
+            <div class="placeholder-media d-flex align-items-center justify-content-center"><span class="text-muted">IMG 03</span></div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="ratio ratio-1x1 rounded-4 overflow-hidden border">
+            <div class="placeholder-media d-flex align-items-center justify-content-center"><span class="text-muted">IMG 04</span></div>
+          </div>
+        </div>
+
+        <div class="col-12 col-lg-6">
+          <div class="ratio ratio-16x9 rounded-4 overflow-hidden border">
+            <div class="placeholder-media d-flex align-items-center justify-content-center"><span class="text-muted">IMG 05（横長）</span></div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="ratio ratio-1x1 rounded-4 overflow-hidden border">
+            <div class="placeholder-media d-flex align-items-center justify-content-center"><span class="text-muted">IMG 06</span></div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="ratio ratio-1x1 rounded-4 overflow-hidden border">
+            <div class="placeholder-media d-flex align-items-center justify-content-center"><span class="text-muted">IMG 07</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section-pad section-soft">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-5">
+          <p class="eyebrow">REVIEWS</p>
+          <h2 class="display-6 fw-bold section-title">お客様の声</h2>
+          <p class="text-body-secondary mb-0">
+            口コミがあると予約率が上がります。実案件ではGoogle/予約サイトから要約して掲載（許可を得る）。
+          </p>
+        </div>
+        <div class="col-lg-7">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <div class="card h-100 quote-card">
+                <div class="card-body">
+                  <div class="small text-muted">30代 / 会社員</div>
+                  <div class="fw-bold mt-2">カラーの透明感がちょうどいい</div>
+                  <p class="text-body-secondary small mt-2 mb-0">
+                    派手すぎず、でも垢抜ける。色落ちまで計算されてる感じが嬉しいです。（デモ）
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="card h-100 quote-card">
+                <div class="card-body">
+                  <div class="small text-muted">20代 / 学生</div>
+                  <div class="fw-bold mt-2">朝が本当に楽になった</div>
+                  <p class="text-body-secondary small mt-2 mb-0">
+                    乾かし方まで教えてくれて、再現できるのがありがたい。（デモ）
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="card h-100 quote-card">
+                <div class="card-body">
+                  <div class="small text-muted">40代 / 自営業</div>
+                  <div class="fw-bold mt-2">スパが気持ちよすぎる</div>
+                  <p class="text-body-secondary small mt-2 mb-0">
+                    仕事の合間にリセットできる感じ。香りの提案も好み。（デモ）
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="card h-100 quote-card">
+                <div class="card-body">
+                  <div class="small text-muted">30代 / 主婦</div>
+                  <div class="fw-bold mt-2">“似合う”の説明が分かりやすい</div>
+                  <p class="text-body-secondary small mt-2 mb-0">
+                    どうしてこの形が合うのか理由が聞けて納得できました。（デモ）
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Booking CTA -->
+  <section class="section-pad" id="booking">
+    <div class="container">
+      <div class="cta rounded-4 p-4 p-md-5">
+        <div class="row g-3 align-items-center">
+          <div class="col-lg-8">
+            <p class="eyebrow mb-2">BOOKING</p>
+            <h2 class="h2 fw-bold mb-2">WEB予約は24時間受付</h2>
+            <p class="text-body-secondary mb-0">
+              予約ボタンの先は、実案件なら予約フォーム/LINE/予約サイトへ。
+              ここはデモなのでリンク先を差し替えて使ってください。
+            </p>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <a class="btn btn-primary btn-lg w-100 w-lg-auto" href="#">今すぐ予約する</a>
+            <div class="small text-muted mt-2">TEL予約：00-1234-5678</div>
+          </div>
+        </div>
+      </div>
+      <div class="alert alert-light border mt-4 mb-0">
+        <strong>ポートフォリオ作品：</strong> 本ページは架空の美容サロンLP（デモ）です。実在の店舗とは関係ありません。
+      </div>
+    </div>
+  </section>
+
+  <!-- Access / Contact -->
+  <section class="section-pad section-soft" id="access">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <p class="eyebrow">ACCESS</p>
+          <h2 class="display-6 fw-bold section-title">アクセス</h2>
+          <p class="text-body-secondary mb-3">
+            〇〇駅 徒歩3分。仕事帰りでも寄りやすい立地（デモ）。<br>
+            〒000-0000 東京都〇〇区〇〇 1-2-3
+          </p>
+          <div class="row g-3">
+            <div class="col-sm-6">
+              <div class="mini p-3 rounded-4">
+                <div class="fw-bold">営業時間</div>
+                <div class="small text-body-secondary mt-1">火〜日 10:00–19:00</div>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="mini p-3 rounded-4">
+                <div class="fw-bold">定休日</div>
+                <div class="small text-body-secondary mt-1">月曜・不定休</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="d-flex gap-2 mt-4" id="contact">
+            <a class="btn btn-outline-secondary" href="mailto:hello@lumina.example">メール</a>
+            <a class="btn btn-primary" href="#booking">予約する</a>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="ratio ratio-16x9 rounded-4 overflow-hidden border shadow-sm">
+            <div class="placeholder-media d-flex align-items-center justify-content-center">
+              <span class="text-muted">MAP（埋め込みに差し替え）</span>
+            </div>
+          </div>
+          <div class="small text-muted mt-2">
+            ※Googleマップ埋め込みに差し替えると実案件っぽさが出ます。
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer py-5">
+    <div class="container">
+      <div class="row g-4 align-items-start">
+        <div class="col-lg-5">
+          <div class="d-flex align-items-center gap-2">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <div>
+              <div class="fw-bold">LUMINA BEAUTY（架空）</div>
+              <div class="small text-muted">Hair / Spa / Brow</div>
+            </div>
+          </div>
+          <p class="small text-muted mt-3 mb-0">
+            〒000-0000 東京都〇〇区〇〇 1-2-3<br>
+            TEL: 00-1234-5678<br>
+            Mail: hello@lumina.example
+          </p>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="row g-3">
+            <div class="col-6 col-md-4">
+              <div class="small text-muted mb-2">メニュー</div>
+              <ul class="list-unstyled mb-0">
+                <li><a class="footer-link" href="#menu">人気メニュー</a></li>
+                <li><a class="footer-link" href="#staff">スタッフ</a></li>
+                <li><a class="footer-link" href="#gallery">ギャラリー</a></li>
+              </ul>
+            </div>
+            <div class="col-6 col-md-4">
+              <div class="small text-muted mb-2">情報</div>
+              <ul class="list-unstyled mb-0">
+                <li><a class="footer-link" href="#features">選ばれる理由</a></li>
+                <li><a class="footer-link" href="#access">アクセス</a></li>
+                <li><a class="footer-link" href="#booking">予約</a></li>
+              </ul>
+            </div>
+            <div class="col-12 col-md-4">
+              <div class="small text-muted mb-2">SNS（デモ）</div>
+              <div class="d-flex flex-wrap gap-2">
+                <a class="btn btn-outline-secondary btn-sm" href="#">Instagram</a>
+                <a class="btn btn-outline-secondary btn-sm" href="#">X</a>
+                <a class="btn btn-outline-secondary btn-sm" href="#">LINE</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <hr class="my-4">
+
+      <div class="d-flex flex-wrap justify-content-between gap-2">
+        <small class="text-muted">© 2026 LUMINA BEAUTY (Fictional) — Portfolio Demo</small>
+        <small class="text-muted">Built with Bootstrap 5</small>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
